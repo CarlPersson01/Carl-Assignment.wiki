@@ -18,5 +18,5 @@ Breakout
 
 ### To do
 
-[ ] implement mechanic
+[ ] implement mechanic  
 [ ] test on player(s)
